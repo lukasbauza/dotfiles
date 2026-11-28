@@ -43,3 +43,5 @@ source $cargo_env
 
 $env.JAVA_HOME = "/usr/lib/openjdk-25/"
 $env.PATH = ($env.PATH | prepend $"($env.JAVA_HOME)/bin")
+
+$env.PATH = ($env.PATH | prepend "~/.dotnetup/")
