@@ -46,3 +46,9 @@ $env.PATH = ($env.PATH | prepend $"($env.JAVA_HOME)/bin")
 
 $env.PATH = ($env.PATH | prepend "~/.dotnetup/")
 $env.DOTNET_CLI_TELEMETRY_OUTPUT = 1
+$env.DOTNET_ROOT = "~/.local/share/dotnetup/dotnet"
+
+$env.PATH = ($env.PATH | prepend [
+  "~/.dotnetup"
+  "~/.local/share/dotnetup/dotnet"
+])
