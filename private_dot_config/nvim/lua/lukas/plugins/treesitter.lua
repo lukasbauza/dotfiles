@@ -4,7 +4,9 @@ return {
   build = ':TSUpdate',
   config = function()
     require("nvim-treesitter").install({
+      "c_sharp",
       "javascript",
+      "json",
       "kotlin",
       "lua",
       "markdown",
@@ -14,6 +16,7 @@ return {
       "typescript",
       "vim",
       "vimdoc",
+      "xml",
       "yaml"
     })
   end,
